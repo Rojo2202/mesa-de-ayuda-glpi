@@ -29,6 +29,20 @@ Abrí http://localhost:8080 y completá el asistente de instalación:
 3. Crear 3 artículos en la base de conocimiento.
 4. Tomar capturas y guardarlas en `docs/capturas/`.
 
+## Capturas
+
+**Tickets resueltos**
+
+![Lista de tickets cerrados](docs/capturas/tickets-cerrados.png)
+
+**Ticket con solución documentada**
+
+![Ticket resuelto](docs/capturas/solucion.png)
+
+**Base de conocimiento**
+
+![Base de conocimiento](docs/capturas/base-de-conocimiento.png)
+
 ## Script de diagnóstico
 ```bash
 ./scripts/diagnostico_pc.sh
